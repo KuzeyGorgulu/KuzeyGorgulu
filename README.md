@@ -10,7 +10,7 @@
  
  🔭 I’m currently working with **Python**
  
- 🌱 I’m currently learning **React, Django**
+ 🌱 I’m currently learning **AI Development**
 
 💬 Ask me about anything **[here](https://github.com/KuzeyGorgulu/KuzeyGorgulu/issues)**
 
